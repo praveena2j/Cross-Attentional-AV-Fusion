@@ -4,6 +4,8 @@ Code for our paper "Cross Attentional Audio-Visual Fusion for Dimensional Emotio
 > **Related work · CVPR Workshops 2025**
 > Our [2025 follow-up](https://praveena2j.github.io/grjca/) explores when to keep original audio and video features alongside cross-attention outputs. [Try both PyTorch blocks on CPU](https://github.com/praveena2j/ABAW8#try-both-blocks-on-cpu).
 
+Our [IEEE TAFFC bibliography](https://github.com/praveena2j/awesome-Weakly-Supervised-Facial-Behavior-Analysis#classification) groups facial expression methods by the type of labels available for the visual stream.
+
 ## Citation
 
 If you find this code useful for your research, please cite our paper.
